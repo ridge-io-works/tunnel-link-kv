@@ -1,0 +1,1 @@
+Verifies Markdown links forwarded over an SSH tunnel Unix socket and outputs key=value status pairs. Supports -n for dry-run target listing.
