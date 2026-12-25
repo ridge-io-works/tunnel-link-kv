@@ -1,0 +1,10 @@
+# local ignores - ridge-io-works
+*.log
+coverage/
+.pytest_cache/
+*.swo
+Thumbs.db
+.idea/
+node_modules/
+dist/
+.DS_Store
